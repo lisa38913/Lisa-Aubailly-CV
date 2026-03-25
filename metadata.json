@@ -1,0 +1,7 @@
+{
+  "name": "Esteban - Lisa's Assistant",
+  "description": "Bilingual AI assistant for Lisa Aubailly's professional portfolio with real-time voice interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
